@@ -26,8 +26,8 @@ Additional Commands:
   help              Help about any command
 
 Flags:
-  -h, --help      help for policytools
-  -v, --version   version for policytools
+  -h, --help[=true|false]      help for policytools
+  -v, --version[=true|false]   version for policytools
 
 Use "policytools [command] --help" for more information about a command.
 ```
